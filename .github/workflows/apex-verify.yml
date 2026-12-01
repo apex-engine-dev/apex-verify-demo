@@ -9,4 +9,4 @@ jobs:
         with: { fetch-depth: 0 }
       - uses: apex-engine-dev/apex-verify@v1
         with:
-          api-key: ${{ secrets.GEMINI_API_KEY }}
+          api-key: ${{ secrets.GEMINI_API_KEY || secrets.GEMINI_API }}
