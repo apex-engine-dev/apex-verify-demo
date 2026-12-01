@@ -1,0 +1,9 @@
+{
+  "name": "tiny-duration",
+  "version": "1.0.0",
+  "description": "Parse durations like \"1h30m\" into milliseconds. A demo project for Apex verify.",
+  "type": "module",
+  "main": "src/duration.js",
+  "scripts": { "test": "node --test" },
+  "license": "MIT"
+}
