@@ -13,3 +13,11 @@ test("minutes only", () => {
 test("empty input throws", () => {
   assert.throws(() => parseDuration(""));
 });
+
+test("seconds", () => {
+  assert.equal(parseDuration("1h30m15s"), 5_415_000);
+});
+
+test("unknown units throw", () => {
+  assert.throws(() => parseDuration("5x"));
+});
